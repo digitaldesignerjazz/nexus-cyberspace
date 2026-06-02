@@ -1,2 +1,3 @@
-# nexus-cyberspace
-Immersive mesh networking + AI agent swarm + QCoin economy prototype
+# Nexus Cyberspace
+
+**A living mesh of agent swarms...
